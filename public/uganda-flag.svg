@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 40">
+  <!-- Uganda flag: black, yellow, red stripes (×2) with white circle and grey crowned crane -->
+  <rect width="60" height="6.67" y="0" fill="#000000"/>
+  <rect width="60" height="6.67" y="6.67" fill="#FCDC04"/>
+  <rect width="60" height="6.67" y="13.33" fill="#D90000"/>
+  <rect width="60" height="6.67" y="20" fill="#000000"/>
+  <rect width="60" height="6.67" y="26.67" fill="#FCDC04"/>
+  <rect width="60" height="6.67" y="33.33" fill="#D90000"/>
+  <!-- White circle -->
+  <circle cx="30" cy="20" r="8" fill="white"/>
+  <!-- Simplified grey crowned crane body -->
+  <ellipse cx="30" cy="21" rx="3.5" ry="4.5" fill="#808080"/>
+  <!-- Head -->
+  <circle cx="30" cy="15.5" r="2" fill="#808080"/>
+  <!-- Red patch on head -->
+  <circle cx="30" cy="14.5" r="0.8" fill="#D90000"/>
+  <!-- Crown (yellow tufts) -->
+  <line x1="29" y1="13" x2="28.5" y2="11.5" stroke="#FCDC04" stroke-width="0.5"/>
+  <line x1="30" y1="12.8" x2="30" y2="11.2" stroke="#FCDC04" stroke-width="0.5"/>
+  <line x1="31" y1="13" x2="31.5" y2="11.5" stroke="#FCDC04" stroke-width="0.5"/>
+  <!-- Wing -->
+  <ellipse cx="27.5" cy="21" rx="2" ry="3" fill="#606060" transform="rotate(-15 27.5 21)"/>
+  <!-- Leg -->
+  <line x1="29.5" y1="25" x2="29" y2="27.5" stroke="#808080" stroke-width="0.6"/>
+  <line x1="30.5" y1="25" x2="31" y2="27.5" stroke="#808080" stroke-width="0.6"/>
+</svg>
